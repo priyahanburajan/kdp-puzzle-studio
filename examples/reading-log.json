@@ -1,0 +1,8 @@
+{
+  "kind": "notebook",
+  "pattern": "reading-log",
+  "title": "My Reading Journal",
+  "subtitle": "Room for 100 books",
+  "trim": "6x9",
+  "pages": 100
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "notebook",
+  "pattern": "recipe",
+  "title": "My Recipe Journal",
+  "subtitle": "100 recipes to keep",
+  "trim": "8x10",
+  "pages": 100
+}

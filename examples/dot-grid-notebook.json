@@ -1,0 +1,7 @@
+{
+  "kind": "notebook",
+  "title": "Dot Grid Notebook",
+  "trim": "7x10",
+  "pattern": "dots",
+  "pages": 150
+}

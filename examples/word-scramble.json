@@ -1,0 +1,9 @@
+{
+  "type": "scramble",
+  "title": "Word Scramble",
+  "subtitle": "30 themed puzzles with answers",
+  "trim": "6x9",
+  "count": 30,
+  "level": "progressive",
+  "seed": "word-scramble-vol-1"
+}

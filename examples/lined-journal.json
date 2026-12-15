@@ -1,0 +1,10 @@
+{
+  "kind": "notebook",
+  "title": "My Journal",
+  "subtitle": "Lined pages with a date line",
+  "trim": "6x9",
+  "pattern": "lined",
+  "spacing": "college",
+  "pages": 120,
+  "dateLine": true
+}

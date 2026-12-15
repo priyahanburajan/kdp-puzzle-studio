@@ -1,0 +1,11 @@
+{
+  "type": "numbersearch",
+  "title": "Large Print Number Search",
+  "subtitle": "80 puzzles with solutions",
+  "trim": "8.5x11",
+  "count": 80,
+  "level": "progressive",
+  "gridSize": 14,
+  "largePrint": true,
+  "seed": "number-search-vol-1"
+}

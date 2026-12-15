@@ -1,0 +1,12 @@
+{
+  "type": "sudoku",
+  "sudokuSize": 6,
+  "title": "Sudoku for Kids",
+  "subtitle": "120 easy to tricky 6 x 6 puzzles",
+  "trim": "8.5x11",
+  "count": 120,
+  "level": "progressive",
+  "perPage": 2,
+  "largePrint": true,
+  "seed": "kids-sudoku-vol-1"
+}

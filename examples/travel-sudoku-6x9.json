@@ -1,0 +1,10 @@
+{
+  "type": "sudoku",
+  "title": "Travel Sudoku",
+  "subtitle": "200 medium puzzles, two to a page",
+  "trim": "6x9",
+  "count": 200,
+  "level": "medium",
+  "perPage": 2,
+  "seed": "travel-sudoku-vol-1"
+}

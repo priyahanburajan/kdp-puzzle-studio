@@ -1,0 +1,16 @@
+{
+  "type": "wordsearch",
+  "title": "Kitchen Word Search",
+  "subtitle": "Large print puzzles for food lovers",
+  "trim": "8.5x11",
+  "count": 3,
+  "level": "easy",
+  "largePrint": true,
+  "gridSize": 14,
+  "seed": "kitchen-word-search",
+  "themes": [
+    { "title": "In the Spice Box", "words": ["Cumin", "Turmeric", "Cardamom", "Cinnamon", "Clove", "Nutmeg", "Saffron", "Fennel", "Mustard", "Pepper", "Coriander", "Paprika"] },
+    { "title": "Breakfast Table", "words": ["Pancake", "Porridge", "Toast", "Omelette", "Muffin", "Waffle", "Yogurt", "Granola", "Bagel", "Croissant", "Honey", "Butter"] },
+    { "title": "Fruit Bowl", "words": ["Mango", "Banana", "Papaya", "Guava", "Orange", "Grape", "Cherry", "Lemon", "Melon", "Peach", "Plum", "Apricot"] }
+  ]
+}

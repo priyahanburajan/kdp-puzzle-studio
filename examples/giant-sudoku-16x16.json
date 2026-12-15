@@ -1,0 +1,10 @@
+{
+  "type": "sudoku",
+  "sudokuSize": 16,
+  "title": "Giant Sudoku 16 x 16",
+  "subtitle": "60 puzzles using 1-9 and A-G",
+  "trim": "8.5x11",
+  "count": 60,
+  "level": "progressive",
+  "seed": "giant-sudoku-vol-1"
+}

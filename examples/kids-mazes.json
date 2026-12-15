@@ -1,0 +1,10 @@
+{
+  "type": "maze",
+  "title": "Amazing Mazes for Kids",
+  "subtitle": "60 mazes from easy to tricky",
+  "trim": "8.5x11",
+  "count": 60,
+  "level": "progressive",
+  "perPage": 1,
+  "seed": "kids-mazes-vol-1"
+}

@@ -1,0 +1,11 @@
+{
+  "type": "sudoku",
+  "title": "Large Print Sudoku",
+  "subtitle": "100 easy to hard puzzles with solutions",
+  "trim": "8.5x11",
+  "count": 100,
+  "level": "progressive",
+  "perPage": 1,
+  "largePrint": true,
+  "seed": "large-print-sudoku-vol-1"
+}
