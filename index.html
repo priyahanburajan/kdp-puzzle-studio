@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDP Puzzle Studio: free puzzle book and notebook maker for Amazon KDP</title>
+<meta name="description" content="Make print-ready sudoku, word search and maze books, and lined, dot grid or graph notebooks for Amazon KDP. Free, open source, runs in your browser. Every puzzle is checked and every font is embedded.">
+<link rel="stylesheet" href="web/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5fbf'/%3E%3Cpath d='M11 4v24M21 4v24M4 11h24M4 21h24' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>KDP Puzzle Studio</h1>
+    <p class="lead">Print-ready puzzle books and notebooks for Amazon KDP. Free and open source. It runs in your browser, so there is nothing to install, no sign-up, and nothing is uploaded.</p>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <form id="form" class="panel" autocomplete="off">
+    <fieldset>
+      <legend>Book</legend>
+      <label>What are you making?
+        <select name="what">
+          <option value="sudoku">Sudoku puzzle book</option>
+          <option value="wordsearch">Word search book</option>
+          <option value="numbersearch">Number search book</option>
+          <option value="scramble">Word scramble book</option>
+          <option value="maze">Maze book</option>
+          <option value="notebook">Notebook or journal (low content)</option>
+        </select>
+      </label>
+      <label>Title <input name="title" value="Sudoku Puzzle Book" maxlength="120"></label>
+      <label>Subtitle <input name="subtitle" value="100 puzzles with solutions" maxlength="160"></label>
+      <label>Author or brand (printed on the title page) <input name="author" maxlength="80"></label>
+      <label>Trim size
+        <select name="trim">
+          <option value="5x8">5 x 8 in</option>
+          <option value="5.5x8.5">5.5 x 8.5 in</option>
+          <option value="6x9">6 x 9 in</option>
+          <option value="7x10">7 x 10 in</option>
+          <option value="8x10">8 x 10 in</option>
+          <option value="8.5x8.5">8.5 x 8.5 in</option>
+          <option value="8.5x11" selected>8.5 x 11 in</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <fieldset data-show="puzzles">
+      <legend>Puzzles</legend>
+      <label data-show="sudoku">Sudoku size
+        <select name="sudokuSize">
+          <option value="9" selected>9 x 9 (classic)</option>
+          <option value="6">6 x 6 (for children)</option>
+          <option value="16">16 x 16 (1-9 and A-G, one per page)</option>
+        </select>
+      </label>
+      <label data-show="grid">Grid size (letters or digits across) <input name="gridSize" type="number" min="8" max="25" value="15"></label>
+      <label>Number of puzzles <input name="count" type="number" min="1" max="500" value="100"></label>
+      <label>Difficulty
+        <select name="level">
+          <option value="progressive">Easy to hard (a third of each)</option>
+          <option value="easy">All easy</option>
+          <option value="medium">All medium</option>
+          <option value="hard">All hard</option>
+        </select>
+      </label>
+      <label data-show="perpage">Puzzles per page
+        <select name="perPage"><option value="1">1 (bigger puzzles)</option><option value="2">2</option></select>
+      </label>
+      <label class="check"><input type="checkbox" name="largePrint"> Large print (bigger type, popular with older solvers)</label>
+      <label class="check"><input type="checkbox" name="howTo" checked> "How to play" page</label>
+      <label class="check"><input type="checkbox" name="solutions" checked> Solutions at the back</label>
+    </fieldset>
+
+    <fieldset data-show="lists">
+      <legend>Word lists</legend>
+      <label class="check"><input type="checkbox" name="builtIn" checked> Use the 30 ready-made themes</label>
+      <label>Your own lists, one theme per line, as <em>Title: word, word, word</em>
+        <textarea name="lists" rows="6" placeholder="Indian Spices: Turmeric, Cumin, Cardamom, Clove, Fennel, Saffron&#10;Kitchen Garden: Basil, Mint, Thyme, Chilli, Coriander"></textarea>
+      </label>
+      <p class="hint">Each puzzle uses one list. In a word search, a word hidden inside another word (like CAT in CATERPILLAR) is flagged, because it would appear twice. In a word scramble, two words with the same letters (like LEMON and MELON) are flagged.</p>
+    </fieldset>
+
+    <fieldset data-show="notebook">
+      <legend>Pages</legend>
+      <label>Pattern
+        <select name="pattern">
+          <option value="lined">Lined</option>
+          <option value="dots">Dot grid</option>
+          <option value="graph">Graph (squares)</option>
+          <option value="blank">Blank</option>
+          <optgroup label="Journal pages">
+            <option value="reading-log">Reading log (one book per page)</option>
+            <option value="recipe">Recipe journal (one recipe per page)</option>
+            <option value="gratitude">Gratitude journal (daily prompts)</option>
+            <option value="habit">Habit tracker (one month per page)</option>
+          </optgroup>
+        </select>
+      </label>
+      <label data-show="lined">Line spacing
+        <select name="spacing">
+          <option value="wide">Wide ruled (11/32 in)</option>
+          <option value="college">College ruled (9/32 in)</option>
+          <option value="narrow">Narrow (1/4 in)</option>
+        </select>
+      </label>
+      <label>Number of pages <input name="pages" type="number" min="22" max="800" value="120"></label>
+      <label class="check" data-show="dateline"><input type="checkbox" name="dateLine"> "Date" line at the top of each page</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Finishing</legend>
+      <label class="check"><input type="checkbox" name="pageNumbers" checked> Page numbers</label>
+      <label>Seed (the same seed always makes the same book) <input name="seed" value="my-first-book" maxlength="60"></label>
+    </fieldset>
+
+    <button type="submit" class="primary">Make my book</button>
+    <p id="status" class="status" role="status"></p>
+  </form>
+
+  <section class="panel result" aria-live="polite">
+    <div id="empty" class="empty">
+      <h2>How it works</h2>
+      <ol>
+        <li>Choose a book type, a trim size and how many puzzles or pages you want.</li>
+        <li>Press <strong>Make my book</strong>. Every puzzle is checked: one solution, and an answer key that matches.</li>
+        <li>Look through the preview and the KDP checklist, then download the interior PDF and upload it to KDP.</li>
+      </ol>
+      <p>You still need a cover. KDP's free Cover Creator works well for this.</p>
+    </div>
+    <div id="out" hidden>
+      <div class="bar">
+        <button id="prev" type="button" aria-label="Previous page">&larr;</button>
+        <span id="pageLabel"></span>
+        <button id="next" type="button" aria-label="Next page">&rarr;</button>
+        <button id="download" type="button" class="primary">Download PDF</button>
+      </div>
+      <canvas id="canvas" aria-label="Page preview"></canvas>
+      <h3>KDP checklist</h3>
+      <ul id="checks" class="checks"></ul>
+      <ul id="notes" class="notes"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Open source under the MIT licence. Type set in Fira Sans (SIL Open Font License), embedded in full as KDP recommends. Not affiliated with Amazon. Always check the KDP previewer before you publish.</p>
+  <p><a href="https://github.com/priyahanburajan/kdp-puzzle-studio">Source code and instructions on GitHub</a></p>
+</footer>
+
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

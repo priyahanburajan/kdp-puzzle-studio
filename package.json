@@ -1,0 +1,18 @@
+{
+  "name": "kdp-puzzle-studio",
+  "version": "1.0.0",
+  "description": "Free, open-source maker of print-ready KDP interiors: sudoku (6x6, 9x9, 16x16), word search, number search, word scramble and maze books, plus notebooks, reading logs, recipe, gratitude and habit tracker journals. Every puzzle is checked, every font is embedded.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "kdp-puzzle": "bin/kdp-puzzle.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": ["kdp", "amazon-kdp", "low-content", "puzzle-book", "sudoku", "word-search", "number-search", "word-scramble", "maze", "journal", "habit-tracker", "self-publishing", "pdf", "agent-skill"],
+  "author": "Priyah Anburajan",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "https://github.com/priyahanburajan/kdp-puzzle-studio.git" },
+  "homepage": "https://priyahanburajan.github.io/kdp-puzzle-studio/"
+}
